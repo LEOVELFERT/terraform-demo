@@ -1,0 +1,41 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code (optional)
+.vscode/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Kitchen-Terraform
+.kitchen/
+.kitchen/*
+.kitchen/**
+
+# Vagrant
+.vagrant/
+
+# Test results
+*.jtl
+
+# Build output
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
